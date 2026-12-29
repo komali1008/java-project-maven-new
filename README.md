@@ -19,10 +19,13 @@ The pipeline is in the [Jenkinsfile](Jenkinsfile).
 - **S3 "bucket is not valid":** removed an extra space from the bucket name
 
 ## Screenshots
-![Pipeline](screenshots/pipeline.png)
-![SonarQube](screenshots/sonarqube.png)
-![S3](screenshots/s3.png)
-![Website](screenshots/website.png)
+![Pipeline](Jenkins_Pipeline.png)
+
+![SonarQube](SonarQube.png)
+
+![S3](s3.png)
+
+![Website](Website.png)
 
 ## Credit
 Sample application by [ReyazShaik](https://github.com/ReyazShaik/java-project-maven-new).
